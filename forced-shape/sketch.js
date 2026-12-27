@@ -86,7 +86,7 @@ const CONFIG = {
   englishWidthRatio: 0.82,
   englishHeightRatio: 0.42,
   englishVerticalPosition: 0.50,
-  englishSampleStep: 3,
+  englishSampleStep: 2,
   englishSteeringForce: 1
 };
 
